@@ -1,0 +1,28 @@
+字段名	                            字段值	                解释	                                                                最佳范围（数值型）
+SSID	                            "Hame"	                当前连接的 Wi-Fi 网络名称（服务集标识）。	                                    -
+BSSID	                            f8:3e:95:57:e9:30	    无线接入点的 MAC 地址（基本服务集标识符）。	                                -
+MAC	                                42:a0:1f:56:c9:49	    当前设备的 Wi-Fi MAC 地址。	                                            -
+Security type	                    2	                    Wi-Fi 安全类型，2 表示 WPA2 安全协议。	                                    -
+Supplicant state	                COMPLETED	            Wi-Fi 状态，COMPLETED 表示设备成功连接到网络。	                            -
+Wi-Fi standard	                    5	                    表示 Wi-Fi 使用的标准，5 表示 802.11ac（Wi-Fi 5）。	                    最新标准为 Wi-Fi 6 (802.11ax)
+RSSI	                            -59	                    接收信号强度指示器，信号强度的一个指标，单位为 dBm，越接近 0 信号越好。	        -30 至 -50 dBm 之间为最佳
+Link speed	                        192Mbps	                设备到路由器的当前链接速度，单位为 Mbps。	                                100Mbps 以上为良好，越高越好
+Tx Link speed	                    192Mbps	                当前发送的链路速度，单位为 Mbps。	                                    100Mbps 以上为良好，越高越好
+Max Supported Tx Link speed	        192Mbps	                路由器支持的最大发送链路速度，单位为 Mbps。	                            100Mbps 以上为良好，越高越好
+Rx Link speed	                    192Mbps	                当前接收的链路速度，单位为 Mbps。	                                    100Mbps 以上为良好，越高越好
+Max Supported Rx Link speed	        192Mbps	                路由器支持的最大接收链路速度，单位为 Mbps。	                            100Mbps 以上为良好，越高越好
+Frequency	                        5220MHz	                当前 Wi-Fi 使用的频率，单位为 MHz，5220MHz 表示使用 5GHz 频段。	        2.4GHz 或 5GHz，5GHz 提供更快速度
+Net ID	                            67	                    当前连接网络的 ID，系统分配的标识符。	                                        -
+Metered hint	                    false	                是否为计费网络，false 表示当前连接不是计费网络。	                            -
+Score	                            60	                    Wi-Fi 连接评分，用于判断连接质量。	                                    50-100 分为较好，越高越好
+CarrierMerged	                    false	                表示该网络是否与运营商网络合并。	                                            -
+SubscriptionId	                    -1	                    当前 Wi-Fi 网络的订阅 ID，一般用于多运营商环境。	                            -
+IsPrimary	                        1	                    设备是否使用此 Wi-Fi 作为主要网络连接，1 表示是。	                            -
+successfulTxPackets	                433	                    成功发送的包数。	                                                    越高越好
+successfulTxPacketsPerSecond	    7.63	                每秒成功发送的包数。	                                                越高越好
+retriedTxPackets	                0	                    重试发送的包数，0 表示没有发生过重传。	                                    越低越好，理想值为 0
+retriedTxPacketsPerSecond	        0.0	                    每秒重试发送的包数。	                                                越低越好，理想值为 0
+lostTxPackets	                    0	                    丢失的发送包数，0 表示没有丢失包。	                                    越低越好，理想值为 0
+lostTxPacketsPerSecond	            0.0	                    每秒丢失的包数。	                                                    越低越好，理想值为 0
+successfulRxPackets	                406	                    成功接收的包数。	                                                    越高越好
+successfulRxPacketsPerSecond	    7.10	                每秒成功接收的包数。	                                                越高越好

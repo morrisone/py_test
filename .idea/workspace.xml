@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9111255d-6bbb-44ec-9017-e6e57874da41" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/c_mqtt_conn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/envir/png/ble_state_nconn.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/envir/png/ble_state_nconn_xiaomi14.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/envir/png/mqtt_state_nconn.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/envir/png/mqtt_state_nconn_redmi10x.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/envir/png/setting_icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/t_ble_ota.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/t_mqtt_conn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/translate.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/test.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/test.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/a_main.py" beforeDir="false" afterPath="$PROJECT_DIR$/a_main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/c_ble_bind.py" beforeDir="false" afterPath="$PROJECT_DIR$/c_ble_bind.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/c_ble_conn.py" beforeDir="false" afterPath="$PROJECT_DIR$/c_ble_conn.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/c_ble_ota.py" beforeDir="false" afterPath="$PROJECT_DIR$/c_ble_ota.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/c_demo.py" beforeDir="false" afterPath="$PROJECT_DIR$/c_demo.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/c_dev.jsonc" beforeDir="false" afterPath="$PROJECT_DIR$/config/c_dev.jsonc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/envir/png/ble_conn.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/envir/png/ble_not_conn.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/envir/png/detail_setting.png" beforeDir="false" afterPath="$PROJECT_DIR$/envir/png/setting_icon_redmi10x.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/f_pre.py" beforeDir="false" afterPath="$PROJECT_DIR$/f_pre.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/t_ble_conn.py" beforeDir="false" afterPath="$PROJECT_DIR$/t_ble_conn.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/z_adb.py" beforeDir="false" afterPath="$PROJECT_DIR$/z_adb.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/z_const.py" beforeDir="false" afterPath="$PROJECT_DIR$/z_const.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/z_log.py" beforeDir="false" afterPath="$PROJECT_DIR$/z_log.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/z_ui.py" beforeDir="false" afterPath="$PROJECT_DIR$/z_ui.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/z_xpath.py" beforeDir="false" afterPath="$PROJECT_DIR$/z_xpath.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/z_zimport.py" beforeDir="false" afterPath="$PROJECT_DIR$/z_zimport.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/z_zz.py" beforeDir="false" afterPath="$PROJECT_DIR$/z_zz.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2pJyl8F89isYcERcfTUfb4D06KH" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.a_main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.c_ble_conn.executor&quot;: &quot;Run&quot;,
+    &quot;Python.c_ble_ota.executor&quot;: &quot;Run&quot;,
+    &quot;Python.f_base.executor&quot;: &quot;Run&quot;,
+    &quot;Python.f_pre.executor&quot;: &quot;Run&quot;,
+    &quot;Python.t_ble_bind.executor&quot;: &quot;Run&quot;,
+    &quot;Python.t_ble_conn.executor&quot;: &quot;Run&quot;,
+    &quot;Python.t_ble_ota.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test.executor&quot;: &quot;Run&quot;,
+    &quot;Python.z_ui.executor&quot;: &quot;Run&quot;,
+    &quot;Python.z_ui_ios.executor&quot;: &quot;Run&quot;,
+    &quot;Python.z_xpath.executor&quot;: &quot;Run&quot;,
+    &quot;Python.z_zimport.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;正在合并 master__ios&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Python.test">
+    <configuration name="a_main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="test" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.10" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/a_main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="test" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="test" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/test.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.test" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-fb887030ada0-aa17d162503b-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-243.21565.199" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="9111255d-6bbb-44ec-9017-e6e57874da41" name="更改" comment="" />
+      <created>1732498621719</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1732498621719</updated>
+    </task>
+    <servers />
+  </component>
+</project>

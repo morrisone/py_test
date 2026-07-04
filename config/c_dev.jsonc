@@ -1,0 +1,110 @@
+[
+  // =============================================== 配置条目 ===============================================
+  {
+    // 是否启用
+    "is_enable": false,
+    // 手机序列号
+    "phone_serial": "00008030-000E5DD91E33802E",
+    // 设备名称(自定义, 可以填SN等)
+    "dev_name": "B2500",
+    // 报告日志存放的根目录
+    // - 请确保路径存在, 且有写入权限
+    // - 请使用绝对路径
+    // - 参数不允许为空
+    // - 参数不允许带空格
+    // - 请使用反斜杠(\)作为路径分隔符
+    // - 请使用英文字符
+    // - 请使用GBK编码
+    "root_log": "/Users/hamezwg/Documents/Hame/test/report",
+    // APP包名
+    "app_pkg": "com.hamedata.marstek",
+    // APP版本
+    "app_ver": "CHINA-1.0.0",
+    // 大包版本
+    "dev_big_ver": "MAINBOARD-1.0.0",
+    // 小包版本
+    "dev_small_ver": "MPPT-1.0.0",
+    // 端口配置
+    "ports_info": [
+      // 端口号 (key)
+      {
+        // 是否启用
+        "is_use": true,
+        // 端口号
+        "dev_port": "/dev/cu.usbserial-B001P1O6",
+        // 波特率
+        "dev_baudrate": "921600",
+        // 写到串口的命令 (某些芯片需要输入指令才会产生动作):
+        // 注意 serial_cmd 仅仅提供给测开人员查阅, 脚本不会自动执行
+        // 如果需要执行指令, 请在脚本根据业务需求把指令转换成bytes再编写代码进行执行
+        "serial_cmd": ""
+      },
+      {
+        "dev_port": "/dev/cu.usbserial-B001OVVW",
+        "is_use": true,
+        "dev_baudrate": "115200",
+        "serial_cmd": [
+          "debug_fc 1"
+        ]
+      }
+    ]
+  },
+  // =============================================== HMM-0001 ===============================================
+  {
+    "is_enable": true,
+
+    "phone_serial": "00008030-000E5DD91E33802E",
+
+    "dev_name": "ACCP-0001",
+    "root_log": "/Users/hamezwg/Documents/Hame/test/report",
+
+    "app_pkg": "com.hamedata.marstek",
+    "app_ver": "1.5.9.15912",
+    "dev_big_ver": "115_control",
+    "dev_small_ver": "000",
+    "ports_info": [
+      {
+        "dev_port": "/dev/cu.usbserial-B001P1O6",
+        "is_use": true,
+
+        "dev_baudrate": "921600",
+        "serial_cmd": []
+      },
+      {
+        "dev_port": "/dev/cu.usbserial-B001OVVW",
+        "is_use": true,
+        "dev_baudrate": "115200",
+        "serial_cmd": [
+          "debug_fc 1"
+        ]
+      }
+    ]
+  },
+  // =============================================== ACCP-0002 ===============================================
+  {
+    "is_enable": false,
+    "phone_serial": "00008030-000E5DD91E33802E",
+    "dev_name": "ACCP-0002",
+    "root_log": "/Users/hamezwg/Documents/Hame/test/report",
+    "app_pkg": "com.hamedata.marstek",
+    "app_ver": "CHINA-1.0.0",
+    "dev_big_ver": "MAINBOARD-1.0.0",
+    "dev_small_ver": "MPPT-1.0.0",
+    "ports_info": [
+      {
+        "is_use": true,
+        "dev_port": "/dev/cu.usbserial-B001OVVW",
+        "dev_baudrate": "115200",
+        "serial_cmd": []
+      },
+      {
+        "is_use": true,
+        "dev_port": "/dev/cu.usbserial-B001P1O6",
+        "dev_baudrate": "921600",
+        "serial_cmd": [
+          "debug_fc 1"
+        ]
+      }
+    ]
+  }
+]
