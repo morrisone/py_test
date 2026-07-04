@@ -1,0 +1,179 @@
+
+=============================================== 环境配置 ================================================
+
+[**] (测开人员) 工具配置
+        (1) python 3.7          |   https://www.python.org/downloads/
+        (2) pycharm 2024        |   https://www.jetbrains.com/pycharm/download/?section=windows
+        (3) scrcpy              |   本工程的scrcpy目录, 无需挪动
+        (4) 所需的库lib           |   工程中的libs, 命令行输入: pip install -r libs.txt
+
+[**] (测开人员) 本工程移植到其他windows PC机的注意事项:
+        (1) 整个工程全部拷贝过去
+        (2) pycharm需要提前右键属性设定"以管理员形式运行"
+
+[**] (测开人员) 文件名规则说明:
+        a_: 为程序的主要入口/规则说明
+        c_: 为UI测试套件
+        f_: 为程序的功能函数(与业务强相关)
+        t_: 为程序的测试用例(与业务强相关)
+        z_: 为程序的底层函数(一般被业务函数调用)
+
+[**] (测开人员) 结构目录说明
+        |-- test: hame的自动化工程名称
+
+        |-- config: 存放配置信息
+            |-- c_dev.cfg : 配置设备信息         ==> 用于配置设备信息,测试报告以及连接储能设备串口时会用到
+            |-- c_rule.txt : 规则说明           ==> 用于规范文件名, 以及说明文件的作用
+            |-- c_wifi.txt : wifi参数说明       ==> 用于配置wifi的参数
+
+        |-- scrcpy: 存放scrcpy的执行文件         ==> 便于后续移植工程
+
+        |-- report: 存放测试报告
+                |-- 时间_手机ID_设备名......: 存放每款手机每个用例的唯一目录
+                    |-- app_log : 存放APP的log
+                    |-- dev_log : 存放设备的log
+                    |-- patch_log : 存放脚本运行的log
+                    |-- record_log : 存放录屏的log
+                    |-- report_log : 存放测试报告
+                    |-- shot_log : 存放截图
+
+        |-- src: 存放源码
+                |-- a_main.py : 主要入口文件        ==> 用于配置测试用例的执行次数
+                |-- c_ble_bind.py : UI用例          ==> 模拟用户行为的UI用例
+                |-- f_base.py : 用例基类            ==> 用于提供给子类继承
+                |-- f_frame.py : 日志窗口           ==> 用于展示实时日志统计记录
+                |-- f_pre.py : 控制录屏的类          ==> 用于控制录屏的类
+                |-- f_record.py : 录屏类            ==> 用于录屏的类
+                |-- t_test.py : 测试用例的demo        ==> 适用于每次都需要重启APP的场景(比如蓝牙连接, 配网, 升级等)
+                |-- t_test2.py : 测试用例的demo       ==> 适用于仅需重启1次APP的场景(比如指令控制, mqtt老化测试等)
+                |-- z_adb.py : 针对android的连接类         ==> 用于提供对android连接的底层操作
+                |-- z_const.py : 常量类                ==> 用于提供一些常量
+                |-- z_jsonc.py : json配置文件读取类      ==> 用于提供对json配置文件的读取操作
+                |-- z_const.py : 常量类                ==> 用于提供一些常量
+                |-- z_log.py : 日志类                  ==> 用于提供对日志的操作
+                |-- z_serial.py : 串口连接类            ==> 用于提供对串口连接的操作
+                |-- z_ui.py : UI操作类                 ==> 用于提供对UI的操作
+                |-- z_xpath.py : xpath操作类           ==> 用于提供对xpath的操作
+                |-- z_zimport.py : 导入类              ==> 用于提供对导入的操作
+                |-- z_zz.py : 工具实验类                   ==> 用于提供一些通用的操作
+
+[**] (测开人员) 涉及到的第三方库(持续迭代):
+        见工程中的libs.txt文件
+
+=============================================== 编写用例 ================================================
+[**] (测开人员) 编写测试用例说明:
+        [1] 用例基类继承
+            (1) 新建py文件, 并创建一个类, 继承 BASE_FUNC
+                class TEST_FUN2(BASE_FUNC):
+
+            (2) 生成__init__()方法, 此处可以存放用例计次的一些变量
+                def __init__(self):
+                        super().__init__()
+
+            (3) 重写start方法
+                def start(self, cfg_dict, exec_count, is_retry=False):
+                    super().start(cfg_dict, exec_count, is_retry)
+
+            (4) 重写override_ui_auto方法
+                def override_ui_auto(self) -> Tuple[BASE_STATE, str]:
+                    return BASE_STATE.XXX, "自定义"
+
+            (5) 完整示例演示
+                class TEST_FUN2(BASE_FUNC):
+
+                    def __init__(self):
+                        super().__init__()
+
+                    def start(self, cfg_dict, exec_count, is_retry=False):
+                        super().start(cfg_dict, exec_count, is_retry)
+
+                    def override_ui_auto(self) -> Tuple[BASE_STATE, str]:
+                        return BASE_STATE.XXX, "自定义"
+
+        [2] API说明
+
+            -- f_base.py -- ==> 该类是所有用例的基类, 用于提供给子类继承 -----------------------------------------------------
+
+            (0) class BASE_FUNC:
+                功能: 用例基类
+
+            (1) def start(cfg_dict, exec_count, is_retry=False):
+                功能: 开始执行用例
+                cfg_dict: 用例配置字典
+                exec_count: 用例执行次数
+                is_retry: 是否重试
+
+            (2) def override_ui_auto() -> Tuple[BASE_STATE, str]:
+                功能: 用于提供给子类重写具体的业务用例
+                返回值: (状态, 说明)
+                状态: BASE_STATE枚举值
+                说明: 用例的说明
+
+            (3) def add_child_success_tick(self):
+                功能: 断言成功后的计次 (适用于需要反复启动APP的场景)
+
+            (4) def add_child_failed_tick(self):
+                功能: 断言失败后的计次 (适用于需要反复启动APP的场景)
+
+            (5) def add_child_report(contents:[]):
+                功能: 添加测试用例的自定义报告内容, 会自动添加到默认报告的末尾
+
+            (6) def cal_any_rate(child_count):
+                功能: 计算任意自定义次数的概率 (适用于需要反复启动APP的场景)
+                child_count: 自定义次数
+
+            (7) def screen_shot(prefix)
+                功能: 截图
+                prefix: 截图名称的自定义前缀
+
+            -- f_pre.py -- ==> 这个类是控制录屏的类 -----------------------------------------------------------------------
+
+            (1) def pre_start(cfg_dict, dev)
+                功能: 开始录屏
+                cfg_dict: 用例配置字典
+                dev: 手机设备对象
+
+            (2) def pre_stop_app_record_del_vcd(r, dev, cfg_dict)
+                功能: 停止app + 停止录屏 + 删除录屏文件
+                场景: 适用于断言成功, 用例一切正常进行后的后续停止操作
+                r: 录屏对象
+                dev: 手机设备对象
+                cfg_dict: 用例配置字典
+
+            (3) def pre_stop_app_record_modify_patch_ex(r, dev, cfg_dict):
+                功能: 停止app + 停止录屏 + 修改前缀为"脚本异常"
+                场景: 适用于脚本异常或者用例连接异常的后续停止操作
+                r: 录屏对象
+                dev: 手机设备对象
+                cfg_dict: 用例配置字典
+
+            (4) def pre_stop_app_record_modify_assert_failed(r, dev, cfg_dict, modify_name):
+                功能: 停止app + 停止录屏 + 修改前缀为"断言自定义名称"
+                场景: 适用于断言失败, 需要记录断言失败后的后续停止操作
+                r: 录屏对象
+                dev: 手机设备对象
+                cfg_dict: 用例配置字典
+                modify_name: 修改的名称
+
+            (5) def pre_stop_app_record(r, dev, cfg_dict):
+                功能: 停止app + 停止录屏
+                场景: 适用于一切用例都测试完毕之后的兜底收尾, 或者需要保存一些特殊过程中的录屏
+                r: 录屏对象
+                dev: 手机设备对象
+                cfg_dict: 用例配置字典
+
+=============================================== 业务操作 ================================================
+[**] (测试人员) 操作的测试用例规程
+        (1) 在 c_dev.jsonc 里先配置测试信息
+            请参考 c_dev.jsonc 文件的配置说明
+        (2) 在 a_main.py 选择需要执行的用例 以及 设定该用例的执行次数
+            ==> "手机序列号" : ["脚本函数", 执行次数]
+            patch_fun_dict = {
+                "R5CT92RM7VT": [TEST_FUN().start, 10],  # 每次都需要重启APP的场景
+                "R5CT92RM7VT": [TEST_FUN2().start, 1],  # 仅需重启1次APP的场景
+            }
+
+        (3) 点击pycharm的run按钮, 开始执行测试用例
+
+=============================================== api-doc文档 ================================================
+执行z_html.py即可生成框架的api文档, zip压缩包在: test/envir/api目录下, 原目录在 test/build 目录下
